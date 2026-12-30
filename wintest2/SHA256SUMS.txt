@@ -1,0 +1,5 @@
+9c33e0e9c7ea68d0ef3733d064588bcb92799c9b788e86d95b23e8738311b778  A-Behnam-Regular.ttf
+27c777081ca51fe6c0bb58f847ae42a90c6c516cd8b46a7f0c5fd3fba8dc455b  B-Behnam-Regular.ttf
+2615a5ecb4ab4fb4ae4986b3b861379adcca23b96b7deccad798c20c8019e29c  Behnam-Regular.ttf
+d2b55a5a8e650ce408af8bfbaa401fbfa690de48b10d523a1733bd54a5f25bc2  C-Sample-Minimal.ttf
+b69fd4c680b8f3f225feabcc655a2c585d97627b8f5f5c0f9985e894069f3a56  D-Vazirmatn-Original.ttf
