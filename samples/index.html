@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بهنام — نمونه‌های اولیهٔ قلم فارسی/انگلیسی</title>
+<style>
+  @font-face { font-family: "Behnam Modern"; src: url("concepts/BehnamModern.woff2") format("woff2"), url("concepts/BehnamModern.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Soft"; src: url("concepts/BehnamSoft.woff2") format("woff2"), url("concepts/BehnamSoft.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Classic"; src: url("concepts/BehnamClassic.woff2") format("woff2"), url("concepts/BehnamClassic.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Minimal"; src: url("concepts/BehnamMinimal.woff2") format("woff2"), url("concepts/BehnamMinimal.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Modern Proof"; src: url("concepts/BehnamModernProof.woff2") format("woff2"), url("concepts/BehnamModernProof.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Soft Proof"; src: url("concepts/BehnamSoftProof.woff2") format("woff2"), url("concepts/BehnamSoftProof.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Classic Proof"; src: url("concepts/BehnamClassicProof.woff2") format("woff2"), url("concepts/BehnamClassicProof.ttf") format("truetype"); }
+  @font-face { font-family: "Behnam Minimal Proof"; src: url("concepts/BehnamMinimalProof.woff2") format("woff2"), url("concepts/BehnamMinimalProof.ttf") format("truetype"); }
+  :root { --paper:#fbfaf7; --ink:#17181c; --grey:#6e7076; --line:#e5e1d8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Behnam Modern", system-ui, sans-serif; }
+  header { padding:34px 6vw 10px; }
+  h1 { font-size:44px; margin:0 0 8px; }
+  .sub { color:var(--grey); font-size:19px; line-height:1.9; max-width:900px; }
+  main { padding:10px 6vw 60px; display:grid; gap:26px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:26px 28px 22px; box-shadow:0 2px 14px rgba(20,20,20,.05); }
+  .card h2 { margin:0 0 4px; font-size:30px; }
+  .card .en { color:var(--grey); font-family:ui-monospace, monospace; font-size:14px; letter-spacing:.04em; }
+  .accent { height:6px; border-radius:3px; margin:12px 0 18px; }
+  .spec { line-height:1.9; }
+  .spec .big { font-size:46px; }
+  .spec .mid { font-size:27px; }
+  .spec .small { font-size:18px; color:#333; }
+  .nums { font-size:26px; letter-spacing:.02em; }
+  .lat { direction:ltr; text-align:left; font-size:24px; }
+  table.params { border-collapse:collapse; font-size:15px; margin-top:10px; }
+  table.params td, table.params th { border:1px solid var(--line); padding:6px 12px; text-align:right; }
+  table.params th { background:#faf7f0; font-weight:600; }
+  .dl { display:inline-block; margin-top:14px; margin-left:10px; padding:8px 16px; border-radius:999px; border:1px solid var(--line); color:var(--ink); text-decoration:none; font-size:15px; background:#fff; }
+  .dl:hover { background:#f3efe6; }
+  .tester textarea { width:100%; min-height:110px; font-size:28px; padding:14px; border-radius:12px; border:1px solid var(--line); }
+  .tester .row { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; align-items:center; }
+  .tester button { font:inherit; font-size:16px; padding:8px 16px; border-radius:999px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .tester button.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .tester output { display:block; margin-top:14px; padding:18px; border:1px dashed var(--line); border-radius:12px; line-height:2; word-break:break-word; }
+  .note { color:var(--grey); font-size:15px; line-height:1.9; }
+  code { font-family:ui-monospace, monospace; background:#f3efe6; padding:1px 7px; border-radius:6px; direction:ltr; display:inline-block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>بهنام — چهار جهتِ طراحی</h1>
+  <p class="sub">
+    این‌ها نمونه‌های اولیه (پیش‌نمونه) برای انتخاب جهت طراحی‌اند، نه قلم نهایی. هر چهار جهت روی یک شبکهٔ واحد
+    ۲۰۴۸ طراحی شده‌اند: حروف فارسی با هر چهار شکل چسبان (ابتدایی، میانی، پایانی، جدا)، لاتین، ارقام هم‌عرضِ
+    فارسی/عربی/لاتین و نشانه‌گذاری. یک جهت را انتخاب کنید یا ترکیبشان را بگویید تا قلم کامل ساخته شود.
+  </p>
+</header>
+<main>
+
+  <section class="card tester">
+    <h2>تست‌خانه — متن خودتان را بنویسید</h2>
+    <p class="note">فونت و اندازه را عوض کنید و هر متنی بنویسید؛ چسبیدن حروف و نیم‌فاصله در مرورگر به‌صورت زنده اعمال می‌شود. نسخه‌های Proof حروف عربی «ي» و «ك» را در نمونه زیرخط‌دار نشان می‌دهند.</p>
+    <textarea id="txt">بهنام، قلمی تازه برای فارسی و انگلیسی — قیمت ۱۲٬۵۰۰ تومان، سال ۱۴۰۴. The quick brown fox jumps over the lazy dog 1234567890.</textarea>
+    <div class="row" id="fontBtns"></div>
+    <div class="row">
+      <button data-proof="0" class="active" id="pOff">عادی</button>
+      <button data-proof="1" id="pOn">Proof (املایی)</button>
+      <label>اندازه: <input type="range" id="size" min="14" max="84" value="36"> <span id="sizeVal">36px</span></label>
+    </div>
+    <output id="out"></output>
+  </section>
+
+  <section class="card">
+    <h2>۱. بهنام مُدرن</h2>
+    <div class="en">BEHNAM MODERN — Vazirmatn-inspired monolinear</div>
+    <div class="accent" style="background:#0E7C7B"></div>
+    <div class="spec" style="font-family:'Behnam Modern'">
+      <div class="big">بهنام، قلمی تازه برای فارسی و انگلیسی</div>
+      <div class="mid">سلام دنیا! این جمله شکل حروف، فاصله‌ها و نیم‌فاصله‌ها را نشان می‌دهد. مدرسه، کتابخانه و دانشجو، خرید شیراز، ظرف و قلم.</div>
+      <div class="nums">قیمت ۱۲٬۵۰۰ تومان — تلفن ۰۲۱-۹۱۰۰۹۱۰۰ — سال ۱۴۰۴ — ٠١٢٣٤٥٦٧٨٩ — 0123456789</div>
+      <div class="lat">The quick brown fox jumps over the lazy dog. ABCDEFGHIJKLM abcdefghijklm NOPQRSTUVWXYZ nopqrstuvwxyz</div>
+    </div>
+    <table class="params" style="font-family:'Behnam Modern'">
+      <tr><th>ضخامت قلم</th><td>۱۸۲</td><th>ارتفاع دندانه</th><td>۶۲۰</td><th>صعود</th><td>۱۵۲۰</td><th>Cap لاتین</th><td>۱۴۸۰</td><th>x-height</th><td>۱۰۶۰</td><th>نقطه</th><td>مربع گرد</td></tr>
+    </table>
+    <p class="note">متعادل‌ترین گزینه: نزدیک‌ترین حس به وزیرمتن، اما با نقطه‌های مربعِ گردِ خودش، کاسه‌های بازتر و لاتین انسان‌گرا هم‌خانواده با فارسی.</p>
+    <a class="dl" href="concepts/BehnamModern.ttf" download>دانلود TTF</a><a class="dl" href="concepts/BehnamModern.woff2" download>دانلود WOFF2</a>
+    <a class="dl" href="specimens/specimen-modern.png">برگ نمونهٔ کامل (PNG)</a>
+  </section>
+
+  <section class="card">
+    <h2>۲. بهنام نرم</h2>
+    <div class="en">BEHNAM SOFT — Dorost-inspired, rounded &amp; friendly</div>
+    <div class="accent" style="background:#E0704F"></div>
+    <div class="spec" style="font-family:'Behnam Soft'">
+      <div class="big">بهنام، قلمی تازه برای فارسی و انگلیسی</div>
+      <div class="mid">سلام دنیا! این جمله شکل حروف، فاصله‌ها و نیم‌فاصله‌ها را نشان می‌دهد. مدرسه، کتابخانه و دانشجو، خرید شیراز، ظرف و قلم.</div>
+      <div class="nums">قیمت ۱۲٬۵۰۰ تومان — تلفن ۰۲۱-۹۱۰۰۹۱۰۰ — سال ۱۴۰۴ — ٠١٢٣٤٥٦٧٨٩ — 0123456789</div>
+      <div class="lat">The quick brown fox jumps over the lazy dog. ABCDEFGHIJKLM abcdefghijklm NOPQRSTUVWXYZ nopqrstuvwxyz</div>
+    </div>
+    <table class="params" style="font-family:'Behnam Soft'">
+      <tr><th>ضخامت قلم</th><td>۲۰۶</td><th>ارتفاع دندانه</th><td>۶۷۵</td><th>صعود</th><td>۱۴۴۵</td><th>Cap لاتین</th><td>۱۴۴۵</td><th>x-height</th><td>۱۱۴۵</td><th>نقطه</th><td>گرد</td></tr>
+    </table>
+    <p class="note">روح «درست»: پایانه‌های گرد، نقطه‌های دایره‌ای بزرگ‌تر، دندانه‌های بلندتر و x-height لاتین بزرگ‌تر برای خوانایی در اندازه‌های ریز و رابط کاربری.</p>
+    <a class="dl" href="concepts/BehnamSoft.ttf" download>دانلود TTF</a><a class="dl" href="concepts/BehnamSoft.woff2" download>دانلود WOFF2</a>
+    <a class="dl" href="specimens/specimen-soft.png">برگ نمونهٔ کامل (PNG)</a>
+  </section>
+
+  <section class="card">
+    <h2>۳. بهنام اصیل</h2>
+    <div class="en">BEHNAM CLASSIC — Naskh-flavoured contrast</div>
+    <div class="accent" style="background:#8A6D2F"></div>
+    <div class="spec" style="font-family:'Behnam Classic'">
+      <div class="big">بهنام، قلمی تازه برای فارسی و انگلیسی</div>
+      <div class="mid">سلام دنیا! این جمله شکل حروف، فاصله‌ها و نیم‌فاصله‌ها را نشان می‌دهد. مدرسه، کتابخانه و دانشجو، خرید شیراز، ظرف و قلم.</div>
+      <div class="nums">قیمت ۱۲٬۵۰۰ تومان — تلفن ۰۲۱-۹۱۰۰۹۱۰۰ — سال ۱۴۰۴ — ٠١٢٣٤٥٦٧٨٩ — 0123456789</div>
+      <div class="lat">The quick brown fox jumps over the lazy dog. ABCDEFGHIJKLM abcdefghijklm NOPQRSTUVWXYZ nopqrstuvwxyz</div>
+    </div>
+    <table class="params" style="font-family:'Behnam Classic'">
+      <tr><th>ضخامت قلم</th><td>۱۹۶</td><th>ضخامت افقی</th><td>۱۰۸</td><th>ارتفاع دندانه</th><td>۵۶۵</td><th>صعود</th><td>۱۶۳۵</td><th>Cap لاتین</th><td>۱۵۰۰</td><th>x-height</th><td>۱۰۱۵</td><th>نقطه</th><td>لوزی</td></tr>
+    </table>
+    <p class="note">کنتراست نسخ‌گرا: عمودی‌های ضخیم و افقی‌های نازک، نقطه‌های لوزی، اتصال‌های تیز و صعودهای بلند؛ مناسب متن‌های ادبی، کتاب و تیترهای رسمی.</p>
+    <a class="dl" href="concepts/BehnamClassic.ttf" download>دانلود TTF</a><a class="dl" href="concepts/BehnamClassic.woff2" download>دانلود WOFF2</a>
+    <a class="dl" href="specimens/specimen-classic.png">برگ نمونهٔ کامل (PNG)</a>
+  </section>
+
+  <section class="card">
+    <h2>۴. بهنام مینیمال</h2>
+    <div class="en">BEHNAM MINIMAL — geometric monolinear, light</div>
+    <div class="accent" style="background:#6C5CE7"></div>
+    <div class="spec" style="font-family:'Behnam Minimal'">
+      <div class="big">بهنام، قلمی تازه برای فارسی و انگلیسی</div>
+      <div class="mid">سلام دنیا! این جمله شکل حروف، فاصله‌ها و نیم‌فاصله‌ها را نشان می‌دهد. مدرسه، کتابخانه و دانشجو، خرید شیراز، ظرف و قلم.</div>
+      <div class="nums">قیمت ۱۲٬۵۰۰ تومان — تلفن ۰۲۱-۹۱۰۰۹۱۰۰ — سال ۱۴۰۴ — ٠١٢٣٤٥٦٧٨٩ — 0123456789</div>
+      <div class="lat">The quick brown fox jumps over the lazy dog. ABCDEFGHIJKLM abcdefghijklm NOPQRSTUVWXYZ nopqrstuvwxyz</div>
+    </div>
+    <table class="params" style="font-family:'Behnam Minimal'">
+      <tr><th>ضخامت قلم</th><td>۱۴۰</td><th>ارتفاع دندانه</th><td>۶۰۰</td><th>صعود</th><td>۱۵۰۵</td><th>Cap لاتین</th><td>۱۴۶۵</td><th>x-height</th><td>۱۰۸۵</td><th>نقطه</th><td>مربع ریز</td><th>پهنای لاتین</th><td>۷٪ پهن‌تر</td></tr>
+    </table>
+    <p class="note">هندسی و سبک: خط یکنواخت نازک‌تر، فاصله‌های باز و لاتین پهن‌تر؛ مناسب رابط کاربری، داشبورد و برندهای تکنولوژیک.</p>
+    <a class="dl" href="concepts/BehnamMinimal.ttf" download>دانلود TTF</a><a class="dl" href="concepts/BehnamMinimal.woff2" download>دانلود WOFF2</a>
+    <a class="dl" href="specimens/specimen-minimal.png">برگ نمونهٔ کامل (PNG)</a>
+  </section>
+
+  <section class="card">
+    <h2>مقایسهٔ سریع و دانلود همه</h2>
+    <p><a href="specimens/comparison.png">برگ مقایسهٔ چهار جهت (PNG)</a></p>
+    <p class="note">نسخه‌های Proof (املایی) هر چهار جهت هم ساخته شده‌اند: <code>Behnam*Proof.ttf / .woff2</code> — در آن‌ها «ي» و «ك» عربی زیرخط‌دار می‌شوند تا در ویرایش دیده شوند. سازوکار کامل نسخهٔ املایی نهایی (نشانه‌گذاری خطاهای رایج املایی، فاصله و نیم‌فاصله) پس از انتخاب جهت پیاده می‌شود؛ توضیحش در README آمده است.</p>
+    <p class="note">وضعیت نمونه‌ها: یک وزن (Regular)، ۳۶۸ گلیف، ۲۷۰ نویسهٔ کدگذاری‌شده. قلم نهایی کامل‌تر خواهد بود (۹ وزن، پوشش کامل‌تر، خروج‌های TTF/WOFF/WOFF2 و نسخه‌های Proof).</p>
+  </section>
+</main>
+<script>
+  const families = [
+    ["Behnam Modern", "مُدرن"], ["Behnam Soft", "نرم"],
+    ["Behnam Classic", "اصیل"], ["Behnam Minimal", "مینیمال"]
+  ];
+  let fam = families[0][0], proof = false;
+  const out = document.getElementById("out");
+  const txt = document.getElementById("txt");
+  const size = document.getElementById("size");
+  const sizeVal = document.getElementById("sizeVal");
+  function render() {
+    out.style.fontFamily = "'" + fam + (proof ? " Proof" : "") + "'";
+    out.style.fontSize = size.value + "px";
+    out.textContent = txt.value;
+    sizeVal.textContent = size.value + "px";
+  }
+  const btns = document.getElementById("fontBtns");
+  families.forEach(([f, fa]) => {
+    const b = document.createElement("button");
+    b.textContent = "بهنام " + fa;
+    if (f === fam) b.classList.add("active");
+    b.onclick = () => {
+      fam = f;
+      btns.querySelectorAll("button").forEach(x => x.classList.remove("active"));
+      b.classList.add("active"); render();
+    };
+    btns.appendChild(b);
+  });
+  document.getElementById("pOff").onclick = e => { proof = false; e.target.classList.add("active"); document.getElementById("pOn").classList.remove("active"); render(); };
+  document.getElementById("pOn").onclick = e => { proof = true; e.target.classList.add("active"); document.getElementById("pOff").classList.remove("active"); render(); };
+  txt.addEventListener("input", render);
+  size.addEventListener("input", render);
+  render();
+</script>
+</body>
+</html>
